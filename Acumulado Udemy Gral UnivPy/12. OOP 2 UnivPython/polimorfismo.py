@@ -61,4 +61,4 @@ perro.hacer_sonido() # el metodo de la clase hija pero del tipo perro, si quito 
 
 print("ejemplo de la clase hija gato")
 gato = Gato ()
-gato.hacer_sonido() # en este caso el que se manda a llamar es el sobre escrito en la clase hija, en este caso el ultiomo que es la de gato
+gato.hacer_sonido() # en este caso el que se manda a llamar es el sobre escrito en la clase hija, en este caso el ultimo que es la de gato
